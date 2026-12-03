@@ -1,1 +1,0 @@
-9.- Implementar un optimizador de memoria slotmap genérico que tenga las funciones básicas de insert, erase, get, destroy, también implementar una función visualizador de memoria del slotmap, puede utilizar colores de ANSI.

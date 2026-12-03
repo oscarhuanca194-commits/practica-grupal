@@ -1,5 +1,0 @@
-15.- Crear un script .sh que monitoree constantemente el uso de la memoria RAM del sistema, si el porcentaje de la memoria usada supera el 85%, el script debe:
-
-• Identificar cual es el proceso que más memoria está consumiendo en ese momento (excluyendo procesos críticos del sistema).
-• Guardar en un archivo de registro (alerta_ram.log) la fecha, la hora, el nombre del proceso y su PID.
-• Mostrar una alerta en pantalla preguntando al usuario si desea finalizar dicho proceso (kill -9) con un tiempo límite de 5 segundos para responder (read –t 5).

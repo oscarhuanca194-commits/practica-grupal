@@ -1,1 +1,0 @@
-8.- Implementar un buffer circular de tamaño cinco, crear dos hilos productores que generen números aleatorios y los inserten en el buffer, y dos hilos consumidores que extraigan datos del buffer y los impriman. Utilizar dos semáforos, uno iniciado en cinco y el otro iniciado en cero para controlar el flujo, más un mutex para proteger la lectura y escritura del buffer.

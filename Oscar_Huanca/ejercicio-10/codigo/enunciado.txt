@@ -1,1 +1,0 @@
-10.- Instalar zsh, powerlevel10K y neovim con los plugins bat, lsd, sudo resaltador de sintaxis, y autocompletado de comandos.
