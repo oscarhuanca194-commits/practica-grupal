@@ -1,0 +1,3 @@
+12.- Generar la siguiente estructura de archivos y directorios usando la Shell de Linux (tomar nota los propietarios, grupos y atributos):
+
+El diagrama de la estructura se encuentra en el enunciado original de la guía.

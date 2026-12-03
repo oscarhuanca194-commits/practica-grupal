@@ -1,0 +1,13 @@
+CARPETA DE OSCAR PARA GITHUB
+
+Cada ejercicio contiene las carpetas codigo y capturas. Las capturas se extrajeron del documento proporcionado.
+El enunciado completo del ejercicio 12 incluye un diagrama que aparece en la guía original; el texto remite a ese diagrama.
+
+Para compilar en Linux:
+  gcc ejercicio_08.c -o ejercicio_08 -pthread
+  ./ejercicio_08
+  gcc ejercicio_09.c -o ejercicio_09
+  ./ejercicio_09
+
+Los scripts 10 y 12 modifican la configuración del sistema. Revise sus comandos antes de ejecutarlos; el 12 necesita permisos de administrador. El script 15 puede finalizar un proceso si se confirma.
+Se agregó stdio.h al ejercicio 8 y se completaron las direcciones de GitHub del ejercicio 10, que estaban incompletas en el documento. Las capturas son las originales del documento, anteriores a estos cambios.
