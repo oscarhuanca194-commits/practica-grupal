@@ -1,0 +1,3 @@
+Ejercicio 17
+
+Virtualizar un sistema operativo móvil (Android o ios) con (VirtualBox, Qemu o Vmware).

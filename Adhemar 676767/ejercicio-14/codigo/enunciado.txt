@@ -1,0 +1,3 @@
+Ejercicio 14
+
+Crear un script .sh que reciba como argumento el nombre de una criptomoneda bitcoin o ethereum. Cada 10 segundos, el script debe consultar una API gratuita como CoinGecko o Mempool, extraer el precio actual en dólares y calcular cuánto valdría un valor de criptomoneda enviado como otro parámetro, si el precio sube respecto a la lectura anterior, debe imprimirlo en verde, si baja, en rojo.

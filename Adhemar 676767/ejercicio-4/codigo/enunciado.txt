@@ -1,0 +1,3 @@
+Ejercicio 4
+
+Simular un estacionamiento con tres plazas disponibles y ocho autos (hilos) intentando entrar al mismo tiempo. Utiliza un semáforo para controlar el acceso, cuando un hilo logra entrar, se debe imprimir un mensaje “Auto X estacionado” donde X es un identificador para cada auto, espera dos segundos y libera la plaza, imprimiendo “Auto X saliendo”.

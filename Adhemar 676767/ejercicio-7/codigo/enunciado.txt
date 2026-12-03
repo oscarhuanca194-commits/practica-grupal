@@ -1,0 +1,3 @@
+Ejercicio 7
+
+Escribir un programa que cree dos procesos hijos, el primer proceso debe crear dos hilos, un hilo para mostrar la fecha por consola cada 2 segundos, el otro hilo para escribir la fecha en un archivo .txt cada 3 segundos, el segundo proceso debe crear dos hilos, los dos hilos deben buscar un número x (introducido por teclado) en un array de 10 millones de números enteros aleatorios, la ejecución del programa debe durar más 20 segundos.
